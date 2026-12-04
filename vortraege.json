@@ -1,0 +1,1154 @@
+[
+ {
+  "playlist_nr": 1,
+  "titel": "مقدمة كتاب حقائق عن التصوف",
+  "video_id": "fBn0DPKu0qQ",
+  "dauer_s": 1040,
+  "datei": "vortraege/001-vortrag.md",
+  "rohdaten": "rohdaten/001-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 2,
+  "titel": "تعريف التصوف",
+  "video_id": "76SWLgntdrU",
+  "dauer_s": 1719,
+  "datei": "vortraege/002-vortrag.md",
+  "rohdaten": "rohdaten/002-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 3,
+  "titel": "نشأة علم التصوف",
+  "video_id": "CZlnxwYeztQ",
+  "dauer_s": 1912,
+  "datei": "vortraege/003-vortrag.md",
+  "rohdaten": "rohdaten/003-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 4,
+  "titel": "نشأة علم التصوف 2",
+  "video_id": "5qOHXVuH5KU",
+  "dauer_s": 1581,
+  "datei": "vortraege/004-2.md",
+  "rohdaten": "rohdaten/004-2.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 5,
+  "titel": "أهمية التصوف",
+  "video_id": "3EaWcdSDfu8",
+  "dauer_s": 2048,
+  "datei": "vortraege/005-vortrag.md",
+  "rohdaten": "rohdaten/005-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 6,
+  "titel": "أهمية التصوف 2",
+  "video_id": "Rgc20LPo-Yk",
+  "dauer_s": 1946,
+  "datei": "vortraege/006-2.md",
+  "rohdaten": "rohdaten/006-2.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 7,
+  "titel": "المنهج العملي في التصوف",
+  "video_id": "4F6LF2prs88",
+  "dauer_s": 1792,
+  "datei": "vortraege/007-vortrag.md",
+  "rohdaten": "rohdaten/007-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 8,
+  "titel": "الصحبة",
+  "video_id": "01VUtQOyCIs",
+  "dauer_s": 1139,
+  "datei": "vortraege/008-vortrag.md",
+  "rohdaten": "rohdaten/008-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 9,
+  "titel": "الصحبة 2",
+  "video_id": "57OQsX8Dm1k",
+  "dauer_s": 1161,
+  "datei": "vortraege/009-2.md",
+  "rohdaten": "rohdaten/009-2.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 10,
+  "titel": "الصحبة 3",
+  "video_id": "uXT8vWDZcVs",
+  "dauer_s": 1222,
+  "datei": "vortraege/010-3.md",
+  "rohdaten": "rohdaten/010-3.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 11,
+  "titel": "الصحبة 4",
+  "video_id": "igXuf9m3uWM",
+  "dauer_s": 1407,
+  "datei": "vortraege/011-4.md",
+  "rohdaten": "rohdaten/011-4.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 12,
+  "titel": "الصحبة 5",
+  "video_id": "9_VMk3PSX3U",
+  "dauer_s": 1420,
+  "datei": "vortraege/012-5.md",
+  "rohdaten": "rohdaten/012-5.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 13,
+  "titel": "الدليل على أهمية الصحبة من كتاب الله سبحانه وتعالى",
+  "video_id": "6dAxdDYhTz4",
+  "dauer_s": 912,
+  "datei": "vortraege/013-vortrag.md",
+  "rohdaten": "rohdaten/013-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 14,
+  "titel": "الدليل على أهمية الصحبة من الأحاديث الشريفة",
+  "video_id": "XhBPtNTZieE",
+  "dauer_s": 1865,
+  "datei": "vortraege/014-vortrag.md",
+  "rohdaten": "rohdaten/014-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 15,
+  "titel": "أقوال الفقهاء والمحدثين في أهمية الصحبة وآدابها",
+  "video_id": "wLm4XhLTmf8",
+  "dauer_s": 1224,
+  "datei": "vortraege/015-vortrag.md",
+  "rohdaten": "rohdaten/015-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 16,
+  "titel": "أقوال العارفين  بالله في فائدة الصحبة وآدابها ( الإمام الغزالي )",
+  "video_id": "A_Pn-CJCDr0",
+  "dauer_s": 1646,
+  "datei": "vortraege/016-vortrag.md",
+  "rohdaten": "rohdaten/016-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 17,
+  "titel": "أقوال العارفين بالله جل جلاله في فضل الصحبة ( الأمير عبد القادر الجزائري )",
+  "video_id": "hfWz9dwcGEs",
+  "dauer_s": 1400,
+  "datei": "vortraege/017-vortrag.md",
+  "rohdaten": "rohdaten/017-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 18,
+  "titel": "أقوال العارفين بالله جل جلاله في فضل الصحبة ( ابن عطاء الله السكندري )",
+  "video_id": "9j9xZx01aWE",
+  "dauer_s": 1504,
+  "datei": "vortraege/018-vortrag.md",
+  "rohdaten": "rohdaten/018-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 19,
+  "titel": "أقوال العارفين بالله جل جلاله في الشيخ المربي",
+  "video_id": "Kbxg4OWHdUg",
+  "dauer_s": 2001,
+  "datei": "vortraege/019-vortrag.md",
+  "rohdaten": "rohdaten/019-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 20,
+  "titel": "البحث عن الوارث المحمدي",
+  "video_id": "0xLEcFkH40c",
+  "dauer_s": 1094,
+  "datei": "vortraege/020-vortrag.md",
+  "rohdaten": "rohdaten/020-vortrag.json",
+  "sammeldatei": "lesen/001-020.md"
+ },
+ {
+  "playlist_nr": 21,
+  "titel": "صفات الوارث المحمدي",
+  "video_id": "NUJHObJ72tU",
+  "dauer_s": 1887,
+  "datei": "vortraege/021-vortrag.md",
+  "rohdaten": "rohdaten/021-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 22,
+  "titel": "صفات الوارث المحمدي 2",
+  "video_id": "niK0DcME2qk",
+  "dauer_s": 1356,
+  "datei": "vortraege/022-2.md",
+  "rohdaten": "rohdaten/022-2.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 23,
+  "titel": "صفات الوارث المحمدي 3",
+  "video_id": "5tUzgP-NGGs",
+  "dauer_s": 1457,
+  "datei": "vortraege/023-3.md",
+  "rohdaten": "rohdaten/023-3.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 24,
+  "titel": "أخذ العهد من الوارث المحمدي",
+  "video_id": "6Uk5smDtGso",
+  "dauer_s": 1850,
+  "datei": "vortraege/024-vortrag.md",
+  "rohdaten": "rohdaten/024-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 25,
+  "titel": "تناقل الإذن",
+  "video_id": "fsp7aFAg8tE",
+  "dauer_s": 1217,
+  "datei": "vortraege/025-vortrag.md",
+  "rohdaten": "rohdaten/025-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 26,
+  "titel": "آداب الوارث المحمدي",
+  "video_id": "JferEm2E8yg",
+  "dauer_s": 1590,
+  "datei": "vortraege/026-vortrag.md",
+  "rohdaten": "rohdaten/026-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 27,
+  "titel": "آداب المريد مع الوارث المحمدي",
+  "video_id": "y_gKVR_4sIs",
+  "dauer_s": 1757,
+  "datei": "vortraege/027-vortrag.md",
+  "rohdaten": "rohdaten/027-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 28,
+  "titel": "آداب المريد مع الوارث المحمدي 2",
+  "video_id": "MIVyez7HA6A",
+  "dauer_s": 1637,
+  "datei": "vortraege/028-2.md",
+  "rohdaten": "rohdaten/028-2.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 29,
+  "titel": "آداب المريد مع الوارث المحمدي 3",
+  "video_id": "qFGlwSGLqw0",
+  "dauer_s": 1641,
+  "datei": "vortraege/029-3.md",
+  "rohdaten": "rohdaten/029-3.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 30,
+  "titel": "آداب المريد مع الوارث المحمدي 4",
+  "video_id": "3WnT31EYoxA",
+  "dauer_s": 1756,
+  "datei": "vortraege/030-4.md",
+  "rohdaten": "rohdaten/030-4.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 31,
+  "titel": "آداب المريد الظاهرة مع الوارث المحمدي",
+  "video_id": "dc7hQUQXKAM",
+  "dauer_s": 1544,
+  "datei": "vortraege/031-vortrag.md",
+  "rohdaten": "rohdaten/031-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 32,
+  "titel": "الأدب الثالث： المبادرة إلى خدمته بقدر الإمكان",
+  "video_id": "Redis77hqrY",
+  "dauer_s": 1301,
+  "datei": "vortraege/032-vortrag.md",
+  "rohdaten": "rohdaten/032-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 33,
+  "titel": "الأدب الخامس： الصبر على مواقفه التربوية",
+  "video_id": "chtPAZUt0Fw",
+  "dauer_s": 1886,
+  "datei": "vortraege/033-vortrag.md",
+  "rohdaten": "rohdaten/033-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 34,
+  "titel": "آداب المريد مع إخوانه",
+  "video_id": "BYHOirBuu4U",
+  "dauer_s": 1263,
+  "datei": "vortraege/034-vortrag.md",
+  "rohdaten": "rohdaten/034-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 35,
+  "titel": "الأدب الرابع： حسن الظن بهم وعدم الانشغال بعيوبهم",
+  "video_id": "vkSwnqT4-_0",
+  "dauer_s": 2006,
+  "datei": "vortraege/035-vortrag.md",
+  "rohdaten": "rohdaten/035-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 36,
+  "titel": "فضل العلم في التصوف",
+  "video_id": "JpvKgh4E5BI",
+  "dauer_s": 1721,
+  "datei": "vortraege/036-vortrag.md",
+  "rohdaten": "rohdaten/036-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 37,
+  "titel": "حكم العلم بأقسامه الثلاث",
+  "video_id": "ZG60H1zYxy4",
+  "dauer_s": 1944,
+  "datei": "vortraege/037-vortrag.md",
+  "rohdaten": "rohdaten/037-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 38,
+  "titel": "مجاهدة النفس وتزكيتها",
+  "video_id": "79pkMcrE16I",
+  "dauer_s": 1800,
+  "datei": "vortraege/038-vortrag.md",
+  "rohdaten": "rohdaten/038-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 39,
+  "titel": "طريقة مجاهدة النفس",
+  "video_id": "-fjG6NP2ZL0",
+  "dauer_s": 2079,
+  "datei": "vortraege/039-vortrag.md",
+  "rohdaten": "rohdaten/039-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 40,
+  "titel": "أقوال العارفين في المجاهدة",
+  "video_id": "QB3f8GpQTzU",
+  "dauer_s": 1507,
+  "datei": "vortraege/040-vortrag.md",
+  "rohdaten": "rohdaten/040-vortrag.json",
+  "sammeldatei": "lesen/021-040.md"
+ },
+ {
+  "playlist_nr": 41,
+  "titel": "رد الشبهات حول المجاهدة",
+  "video_id": "p7UMk2EpaZk",
+  "dauer_s": 1660,
+  "datei": "vortraege/041-vortrag.md",
+  "rohdaten": "rohdaten/041-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 42,
+  "titel": "الرد على الشبهة الثانية",
+  "video_id": "rDs_lzjdwzo",
+  "dauer_s": 1632,
+  "datei": "vortraege/042-vortrag.md",
+  "rohdaten": "rohdaten/042-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 43,
+  "titel": "الذكر ومعانيه ودليله من القرآن الكريم",
+  "video_id": "r731k6dIQL0",
+  "dauer_s": 1647,
+  "datei": "vortraege/043-vortrag.md",
+  "rohdaten": "rohdaten/043-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 44,
+  "titel": "فضيلة الذكر ودليله من السنة",
+  "video_id": "ZKYFkAY2P9A",
+  "dauer_s": 1407,
+  "datei": "vortraege/044-vortrag.md",
+  "rohdaten": "rohdaten/044-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 45,
+  "titel": "أقوال العلماء بالله في فضل الذِّكر",
+  "video_id": "Wwzp7cF_QK8",
+  "dauer_s": 1706,
+  "datei": "vortraege/045-vortrag.md",
+  "rohdaten": "rohdaten/045-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 46,
+  "titel": "أقسام الذِّكر",
+  "video_id": "TrrpszJ_fmY",
+  "dauer_s": 2044,
+  "datei": "vortraege/046-vortrag.md",
+  "rohdaten": "rohdaten/046-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 47,
+  "titel": "ذِّكر اللسان وذِّكر القلب",
+  "video_id": "sAJ4cvBf32w",
+  "dauer_s": 1129,
+  "datei": "vortraege/047-vortrag.md",
+  "rohdaten": "rohdaten/047-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 48,
+  "titel": "الذِّكر المنفرد والذِّكر مع الجماعة",
+  "video_id": "Z2tzdK7ilY8",
+  "dauer_s": 1019,
+  "datei": "vortraege/048-vortrag.md",
+  "rohdaten": "rohdaten/048-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 49,
+  "titel": "آداب الذِّكر المنفرد",
+  "video_id": "AUExapM-xjQ",
+  "dauer_s": 1475,
+  "datei": "vortraege/049-vortrag.md",
+  "rohdaten": "rohdaten/049-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 50,
+  "titel": "آداب الذكر مع الجماعة",
+  "video_id": "6JUeKiY7EoA",
+  "dauer_s": 2041,
+  "datei": "vortraege/050-vortrag.md",
+  "rohdaten": "rohdaten/050-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 51,
+  "titel": "الذكر المقيد والذكر المطلق",
+  "video_id": "3Z9DypF63sI",
+  "dauer_s": 1453,
+  "datei": "vortraege/051-vortrag.md",
+  "rohdaten": "rohdaten/051-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 52,
+  "titel": "ألفاظ الذِّكر وصيغه",
+  "video_id": "FQZGL7GmjI8",
+  "dauer_s": 1709,
+  "datei": "vortraege/052-vortrag.md",
+  "rohdaten": "rohdaten/052-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 53,
+  "titel": "التحذير من ترك الذكر",
+  "video_id": "fqPUAG9fp2c",
+  "dauer_s": 1329,
+  "datei": "vortraege/053-vortrag.md",
+  "rohdaten": "rohdaten/053-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 54,
+  "titel": "الحركة في الذكر",
+  "video_id": "1Xg7ysuXPog",
+  "dauer_s": 1498,
+  "datei": "vortraege/054-vortrag.md",
+  "rohdaten": "rohdaten/054-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 55,
+  "titel": "الإنشاد والسماع في المسجد",
+  "video_id": "v3_vrzxvrBc",
+  "dauer_s": 2105,
+  "datei": "vortraege/055-vortrag.md",
+  "rohdaten": "rohdaten/055-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 56,
+  "titel": "فوائد الذكر إجمالا",
+  "video_id": "3s8r2CDix3M",
+  "dauer_s": 1977,
+  "datei": "vortraege/056-vortrag.md",
+  "rohdaten": "rohdaten/056-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 57,
+  "titel": "وِرد الصوفية",
+  "video_id": "ujyg34rGlOc",
+  "dauer_s": 2343,
+  "datei": "vortraege/057-vortrag.md",
+  "rohdaten": "rohdaten/057-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 58,
+  "titel": "المذاكرة",
+  "video_id": "gbyiLsR2YdY",
+  "dauer_s": 2272,
+  "datei": "vortraege/058-vortrag.md",
+  "rohdaten": "rohdaten/058-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 59,
+  "titel": "الخلوة",
+  "video_id": "ItkRAUGGLto",
+  "dauer_s": 1783,
+  "datei": "vortraege/059-vortrag.md",
+  "rohdaten": "rohdaten/059-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 60,
+  "titel": "الدليل على الخلوة من القرآن الكريم والسنة",
+  "video_id": "a1E5dTdFqcI",
+  "dauer_s": 1728,
+  "datei": "vortraege/060-vortrag.md",
+  "rohdaten": "rohdaten/060-vortrag.json",
+  "sammeldatei": "lesen/041-060.md"
+ },
+ {
+  "playlist_nr": 61,
+  "titel": "أقوال العلماء في أهمية الخلوة وفوائدها",
+  "video_id": "pFGZ0aY2_kg",
+  "dauer_s": 1659,
+  "datei": "vortraege/061-vortrag.md",
+  "rohdaten": "rohdaten/061-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 62,
+  "titel": "أقوال العلماء في أهمية الخلوة ⧸قول الشيخ الأكبر في أهمية الخلوة",
+  "video_id": "Q9eDnMOjz9U",
+  "dauer_s": 1751,
+  "datei": "vortraege/062-vortrag.md",
+  "rohdaten": "rohdaten/062-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 63,
+  "titel": "فوائد الخلوة",
+  "video_id": "uWhXIELtUoc",
+  "dauer_s": 1990,
+  "datei": "vortraege/063-vortrag.md",
+  "rohdaten": "rohdaten/063-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 64,
+  "titel": "طريق الوصول إلى الله تبارك وتعالى",
+  "video_id": "BOiGbMHkU9g",
+  "dauer_s": 1731,
+  "datei": "vortraege/064-vortrag.md",
+  "rohdaten": "rohdaten/064-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 65,
+  "titel": "طريق الوصول إلى الله تبارك وتعالى ⧸قول أبو بكر الكتاني",
+  "video_id": "MqjoQsqk5Yg",
+  "dauer_s": 1565,
+  "datei": "vortraege/065-vortrag.md",
+  "rohdaten": "rohdaten/065-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 66,
+  "titel": "طريق الوصول إلى الله تبارك وتعالى ⧸قول الشيخ الأكبر",
+  "video_id": "qSmRHJSUQxM",
+  "dauer_s": 2247,
+  "datei": "vortraege/066-vortrag.md",
+  "rohdaten": "rohdaten/066-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 67,
+  "titel": "التوبة",
+  "video_id": "k6Vl5J_sf-8",
+  "dauer_s": 2056,
+  "datei": "vortraege/067-vortrag.md",
+  "rohdaten": "rohdaten/067-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 68,
+  "titel": "شروط التوبة",
+  "video_id": "tObsWRqQdxg",
+  "dauer_s": 1914,
+  "datei": "vortraege/068-vortrag.md",
+  "rohdaten": "rohdaten/068-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 69,
+  "titel": "المحاسبة",
+  "video_id": "_atWk2dV3zk",
+  "dauer_s": 1898,
+  "datei": "vortraege/069-vortrag.md",
+  "rohdaten": "rohdaten/069-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 70,
+  "titel": "الخوف والرجاء",
+  "video_id": "AlnnweFSzzQ",
+  "dauer_s": 1723,
+  "datei": "vortraege/070-vortrag.md",
+  "rohdaten": "rohdaten/070-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 71,
+  "titel": "الصدق",
+  "video_id": "kgP5h-nE7rs",
+  "dauer_s": 1046,
+  "datei": "vortraege/071-vortrag.md",
+  "rohdaten": "rohdaten/071-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 72,
+  "titel": "مراتب الصدق",
+  "video_id": "DHzveX3KO_E",
+  "dauer_s": 1761,
+  "datei": "vortraege/072-vortrag.md",
+  "rohdaten": "rohdaten/072-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 73,
+  "titel": "الإخلاص تعريفه وأهميته في الكتاب والسنة",
+  "video_id": "Q-tY_kwnYMw",
+  "dauer_s": 1162,
+  "datei": "vortraege/073-vortrag.md",
+  "rohdaten": "rohdaten/073-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 74,
+  "titel": "أهمية الإخلاص",
+  "video_id": "Qnya0mYnpUE",
+  "dauer_s": 1484,
+  "datei": "vortraege/074-vortrag.md",
+  "rohdaten": "rohdaten/074-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 75,
+  "titel": "شوائب الإخلاص في أعمال السالك",
+  "video_id": "gKYTOLJ4hrM",
+  "dauer_s": 2119,
+  "datei": "vortraege/075-vortrag.md",
+  "rohdaten": "rohdaten/075-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 76,
+  "titel": "الصبر",
+  "video_id": "YmNxQTH6d0Q",
+  "dauer_s": 2122,
+  "datei": "vortraege/076-vortrag.md",
+  "rohdaten": "rohdaten/076-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 77,
+  "titel": "الورع",
+  "video_id": "ADuIbmYmd6g",
+  "dauer_s": 1956,
+  "datei": "vortraege/077-vortrag.md",
+  "rohdaten": "rohdaten/077-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 78,
+  "titel": "الزهد",
+  "video_id": "iqQ-b2GCTNA",
+  "dauer_s": 2056,
+  "datei": "vortraege/078-vortrag.md",
+  "rohdaten": "rohdaten/078-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 79,
+  "titel": "الزهد 2",
+  "video_id": "PxskilFTO4c",
+  "dauer_s": 2053,
+  "datei": "vortraege/079-2.md",
+  "rohdaten": "rohdaten/079-2.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 80,
+  "titel": "أهمية الزهد في طريقنا إلى الله سبحانه وتعالى",
+  "video_id": "Za17gAiZqXg",
+  "dauer_s": 1979,
+  "datei": "vortraege/080-vortrag.md",
+  "rohdaten": "rohdaten/080-vortrag.json",
+  "sammeldatei": "lesen/061-080.md"
+ },
+ {
+  "playlist_nr": 81,
+  "titel": "حقيقة الزهد",
+  "video_id": "ZNUVXaVdW2U",
+  "dauer_s": 2166,
+  "datei": "vortraege/081-vortrag.md",
+  "rohdaten": "rohdaten/081-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 82,
+  "titel": "تعريف الرضا",
+  "video_id": "9fA_zCUoMXs",
+  "dauer_s": 2113,
+  "datei": "vortraege/082-vortrag.md",
+  "rohdaten": "rohdaten/082-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 83,
+  "titel": "فضل الرضا",
+  "video_id": "UjJvFt4MieE",
+  "dauer_s": 2135,
+  "datei": "vortraege/083-vortrag.md",
+  "rohdaten": "rohdaten/083-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 84,
+  "titel": "تصحيح الأفكار في موضوع الرضا",
+  "video_id": "cntVfTVT01I",
+  "dauer_s": 1595,
+  "datei": "vortraege/084-vortrag.md",
+  "rohdaten": "rohdaten/084-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 85,
+  "titel": "الشبهات الواردة في قضية الرضا",
+  "video_id": "gFaC2HQlMVY",
+  "dauer_s": 2130,
+  "datei": "vortraege/085-vortrag.md",
+  "rohdaten": "rohdaten/085-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 86,
+  "titel": "التوكل",
+  "video_id": "qlOSQpBbR-E",
+  "dauer_s": 2288,
+  "datei": "vortraege/086-vortrag.md",
+  "rohdaten": "rohdaten/086-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 87,
+  "titel": "تعريف الشكر",
+  "video_id": "F_XWP3AnWzQ",
+  "dauer_s": 2079,
+  "datei": "vortraege/087-vortrag.md",
+  "rohdaten": "rohdaten/087-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 88,
+  "titel": "مراتب الشاكرين",
+  "video_id": "pznAO51vXSo",
+  "dauer_s": 1966,
+  "datei": "vortraege/088-vortrag.md",
+  "rohdaten": "rohdaten/088-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 89,
+  "titel": "من ثمرات التصوف",
+  "video_id": "nssgy38-oxE",
+  "dauer_s": 1241,
+  "datei": "vortraege/089-vortrag.md",
+  "rohdaten": "rohdaten/089-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 90,
+  "titel": "المحبة من الله ومن العبد",
+  "video_id": "GgHW7gWHRXk",
+  "dauer_s": 1655,
+  "datei": "vortraege/090-vortrag.md",
+  "rohdaten": "rohdaten/090-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 91,
+  "titel": "المحبة دليلها وفضلها",
+  "video_id": "j846EeG-bxk",
+  "dauer_s": 1979,
+  "datei": "vortraege/091-vortrag.md",
+  "rohdaten": "rohdaten/091-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 92,
+  "titel": "أدلة محبة العبد لله تعالى",
+  "video_id": "aUu2tvgcte4",
+  "dauer_s": 1710,
+  "datei": "vortraege/092-vortrag.md",
+  "rohdaten": "rohdaten/092-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 93,
+  "titel": "علامات المحبة",
+  "video_id": "7Erbyqk5pJs",
+  "dauer_s": 2316,
+  "datei": "vortraege/093-vortrag.md",
+  "rohdaten": "rohdaten/093-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 94,
+  "titel": "مراتب المحبة",
+  "video_id": "Rq0j_KqnrFs",
+  "dauer_s": 1579,
+  "datei": "vortraege/094-vortrag.md",
+  "rohdaten": "rohdaten/094-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 95,
+  "titel": "ثمرات المحبة",
+  "video_id": "_7mgDRDKiGE",
+  "dauer_s": 1607,
+  "datei": "vortraege/095-vortrag.md",
+  "rohdaten": "rohdaten/095-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 96,
+  "titel": "تعريف الكشف",
+  "video_id": "JJUj27UnZ9c",
+  "dauer_s": 1806,
+  "datei": "vortraege/096-vortrag.md",
+  "rohdaten": "rohdaten/096-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 97,
+  "titel": "الكشف عند رسول الله صلى الله عليه وسلم",
+  "video_id": "yEqTJb2Ap4Y",
+  "dauer_s": 1499,
+  "datei": "vortraege/097-vortrag.md",
+  "rohdaten": "rohdaten/097-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 98,
+  "titel": "كشف العارفين",
+  "video_id": "X46DjZ3jzy0",
+  "dauer_s": 1958,
+  "datei": "vortraege/098-vortrag.md",
+  "rohdaten": "rohdaten/098-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 99,
+  "titel": "تعريف الإلهام",
+  "video_id": "M8IMQonXpoM",
+  "dauer_s": 1775,
+  "datei": "vortraege/099-vortrag.md",
+  "rohdaten": "rohdaten/099-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 100,
+  "titel": "كرامات الأولياء",
+  "video_id": "D_flheF2Y3Q",
+  "dauer_s": 1884,
+  "datei": "vortraege/100-vortrag.md",
+  "rohdaten": "rohdaten/100-vortrag.json",
+  "sammeldatei": "lesen/081-100.md"
+ },
+ {
+  "playlist_nr": 101,
+  "titel": "الحكمة من إجراء الكرامات على أيدي الأولياء",
+  "video_id": "DyYAyanZhA8",
+  "dauer_s": 2026,
+  "datei": "vortraege/101-vortrag.md",
+  "rohdaten": "rohdaten/101-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 102,
+  "titel": "موقف الصوفية من الكرامات",
+  "video_id": "XMZ6JWWUNis",
+  "dauer_s": 1489,
+  "datei": "vortraege/102-vortrag.md",
+  "rohdaten": "rohdaten/102-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 103,
+  "titel": "تصحيح الأفكار عن التصوف",
+  "video_id": "lf2Akh5EQjE",
+  "dauer_s": 2037,
+  "datei": "vortraege/103-vortrag.md",
+  "rohdaten": "rohdaten/103-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 104,
+  "titel": "مناقشة المتحاملين على الصوفية",
+  "video_id": "IhnLlg7C8b8",
+  "dauer_s": 1294,
+  "datei": "vortraege/104-vortrag.md",
+  "rohdaten": "rohdaten/104-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 105,
+  "titel": "مناقشة المتحاملين على الصوفية - قال لكنهم ينكرون هذه التسمية الشريعة والطريقة والحقيقة",
+  "video_id": "8gS3NEd4xRI",
+  "dauer_s": 1670,
+  "datei": "vortraege/105-vortrag.md",
+  "rohdaten": "rohdaten/105-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 106,
+  "titel": "التحذير من الفصل بين الحقيقة والشريعة",
+  "video_id": "OOQdz2t4JHM",
+  "dauer_s": 1884,
+  "datei": "vortraege/106-vortrag.md",
+  "rohdaten": "rohdaten/106-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 107,
+  "titel": "الفقهاء الصوفية",
+  "video_id": "lUMVs62kITw",
+  "dauer_s": 1843,
+  "datei": "vortraege/107-vortrag.md",
+  "rohdaten": "rohdaten/107-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 108,
+  "titel": "التنبيه حول الدس الموجود في الكتب",
+  "video_id": "DEZjHyBe6aM",
+  "dauer_s": 1462,
+  "datei": "vortraege/108-vortrag.md",
+  "rohdaten": "rohdaten/108-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 109,
+  "titel": "الدس في كتب التفسير",
+  "video_id": "GxS23cRQX_A",
+  "dauer_s": 2019,
+  "datei": "vortraege/109-vortrag.md",
+  "rohdaten": "rohdaten/109-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 110,
+  "titel": "الدس في كتب الحديث الشريف والكذب على النبي عليه الصلاة والسلام",
+  "video_id": "o1AGV9aTZvg",
+  "dauer_s": 1811,
+  "datei": "vortraege/110-vortrag.md",
+  "rohdaten": "rohdaten/110-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 111,
+  "titel": "الدس في كتب التصوف",
+  "video_id": "c5FnRXig9Zs",
+  "dauer_s": 1777,
+  "datei": "vortraege/111-vortrag.md",
+  "rohdaten": "rohdaten/111-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 112,
+  "titel": "بعض أمثلة الدس على بعض علماء التصوف",
+  "video_id": "4RjP2YekKHc",
+  "dauer_s": 1699,
+  "datei": "vortraege/112-vortrag.md",
+  "rohdaten": "rohdaten/112-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 113,
+  "titel": "الدس في كتب الشيخ الأكبر",
+  "video_id": "d8Fz-fKusLY",
+  "dauer_s": 1885,
+  "datei": "vortraege/113-vortrag.md",
+  "rohdaten": "rohdaten/113-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 114,
+  "titel": "الفهم الصحيح لمصطلحات الصوفية",
+  "video_id": "kcZlTQfgq-g",
+  "dauer_s": 1722,
+  "datei": "vortraege/114-vortrag.md",
+  "rohdaten": "rohdaten/114-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 115,
+  "titel": "تأويل كلام الأولياء",
+  "video_id": "O3T0Vd-IOSE",
+  "dauer_s": 1413,
+  "datei": "vortraege/115-vortrag.md",
+  "rohdaten": "rohdaten/115-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 116,
+  "titel": "التحذير من فهم كلام الأولياء على خلاف مرادهم",
+  "video_id": "ZY1LfvvJN9Y",
+  "dauer_s": 1789,
+  "datei": "vortraege/116-vortrag.md",
+  "rohdaten": "rohdaten/116-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 117,
+  "titel": "كتب الصوفية على ثلاثة أقسام",
+  "video_id": "joVpwht3YlI",
+  "dauer_s": 1405,
+  "datei": "vortraege/117-vortrag.md",
+  "rohdaten": "rohdaten/117-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 118,
+  "titel": "بعض الأمثلة عن كلام الأولياء وتأويله",
+  "video_id": "4PTSs0RyUhw",
+  "dauer_s": 2039,
+  "datei": "vortraege/118-vortrag.md",
+  "rohdaten": "rohdaten/118-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 119,
+  "titel": "التحذير من فكرة الحلول والاتحاد",
+  "video_id": "CnpdYVIiin4",
+  "dauer_s": 1910,
+  "datei": "vortraege/119-vortrag.md",
+  "rohdaten": "rohdaten/119-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 120,
+  "titel": "بيان حقيقة وحدة الوجود",
+  "video_id": "pjNwzxNGYz0",
+  "dauer_s": 1370,
+  "datei": "vortraege/120-vortrag.md",
+  "rohdaten": "rohdaten/120-vortrag.json",
+  "sammeldatei": "lesen/101-120.md"
+ },
+ {
+  "playlist_nr": 121,
+  "titel": "بين الصوفية وأدعياء التصوف",
+  "video_id": "Vjjbo795Rks",
+  "dauer_s": 1495,
+  "datei": "vortraege/121-vortrag.md",
+  "rohdaten": "rohdaten/121-vortrag.json",
+  "sammeldatei": "lesen/121-128.md"
+ },
+ {
+  "playlist_nr": 122,
+  "titel": "المؤمن بين كره المذمة ومحبة المدح",
+  "video_id": "kxPEdQ567Aw",
+  "dauer_s": 593,
+  "datei": "vortraege/122-vortrag.md",
+  "rohdaten": "rohdaten/122-vortrag.json",
+  "sammeldatei": "lesen/121-128.md"
+ },
+ {
+  "playlist_nr": 123,
+  "titel": "شهادات العلماء في التصوف",
+  "video_id": "fB_NFbeojwo",
+  "dauer_s": 1706,
+  "datei": "vortraege/123-vortrag.md",
+  "rohdaten": "rohdaten/123-vortrag.json",
+  "sammeldatei": "lesen/121-128.md"
+ },
+ {
+  "playlist_nr": 124,
+  "titel": "شهادات العلماء في التصوف ⧸شهادة ابن خلدون",
+  "video_id": "bNC-3k7BWeA",
+  "dauer_s": 1697,
+  "datei": "vortraege/124-vortrag.md",
+  "rohdaten": "rohdaten/124-vortrag.json",
+  "sammeldatei": "lesen/121-128.md"
+ },
+ {
+  "playlist_nr": 125,
+  "titel": "شهادات العلماء في التصوف ⧸شهادة الشيخ محمد عبده",
+  "video_id": "TgQlSUTvBBE",
+  "dauer_s": 1793,
+  "datei": "vortraege/125-vortrag.md",
+  "rohdaten": "rohdaten/125-vortrag.json",
+  "sammeldatei": "lesen/121-128.md"
+ },
+ {
+  "playlist_nr": 126,
+  "titel": "شهادات العلماء في التصوف ⧸شهادة الأستاذ الشيخ أحمد الشرباصي",
+  "video_id": "V7r4c4P7lS8",
+  "dauer_s": 1997,
+  "datei": "vortraege/126-vortrag.md",
+  "rohdaten": "rohdaten/126-vortrag.json",
+  "sammeldatei": "lesen/121-128.md"
+ },
+ {
+  "playlist_nr": 127,
+  "titel": "شهادات العلماء في التصوف ⧸شهادة أبو الحسن الندوي",
+  "video_id": "mfqugSnq6VE",
+  "dauer_s": 1352,
+  "datei": "vortraege/127-vortrag.md",
+  "rohdaten": "rohdaten/127-vortrag.json",
+  "sammeldatei": "lesen/121-128.md"
+ },
+ {
+  "playlist_nr": 128,
+  "titel": "شهادات العلماء في التصوف ⧸شهادة الأستاذ صبري عابدين",
+  "video_id": "U99B1y6TgJE",
+  "dauer_s": 1301,
+  "datei": "vortraege/128-vortrag.md",
+  "rohdaten": "rohdaten/128-vortrag.json",
+  "sammeldatei": "lesen/121-128.md"
+ }
+]

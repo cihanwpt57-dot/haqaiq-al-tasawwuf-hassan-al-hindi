@@ -1,0 +1,9 @@
+{
+ "src": "C:\\Users\\cihan\\whisper\\haqaiq-tasawwuf\\transkripte",
+ "out": "C:\\Users\\cihan\\whisper\\haqaiq-tasawwuf\\repo",
+ "reihe": "شرح حقائق عن التصوف لعبد القادر عيسى (Abd al-Qadir Isa, Haqaiq an al-Tasawwuf)",
+ "sprecher": "فضيلة الشيخ حسان الهندي (Shaykh Hassan al-Hindi)",
+ "sprache": "ar",
+ "gruppe": 20,
+ "titel_weg": "^\\d+\\s*-?\\s*"
+}
